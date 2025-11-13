@@ -1,0 +1,86 @@
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #998;
+    margin: 0;
+}
+
+h1 {
+    color: rgb(43, 43, 33);
+    filter: drop-shadow(2px 2px 5px #666);
+    position: fixed;
+    top: -4rem;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    font-size: 8rem;
+}
+
+.timer-display {
+    font-size: 8rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #f7f6de;
+    font-family: 'Courier New', Courier, monospace;
+    transition: all 0.3s;
+}
+
+.timer-container {
+    text-align: center;
+    background-color: #64756e;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.input-group input {
+    width: 80px;
+    padding: 10px;
+    font-size: 2rem;
+    text-align: center;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    -webkit-appearance: textfield;
+    -moz-appearance: textfield;
+    appearance: textfield;
+}
+
+.input-group {
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 2rem;
+    margin: 5px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    transition: all 0.3s;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+}
+
+#start-btn { background-color: #636b63; }
+#stop-btn { background-color: #636b63; }
+#reset-btn { background-color: #636b63; }
+#set-btn { background-color: #636b63; }
+
+
+#start-btn:hover { background-color: #99a8a4; font-size: 2.05rem; }
+#stop-btn:hover { background-color: #99a8a4; font-size: 2.05rem; }
+#reset-btn:hover { background-color: #99a8a4; font-size: 2.05rem; }
+#set-btn:hover { background-color: #99a8a4; font-size: 2.05rem; }
+
+#start-btn:active { font-size: 30px; }
+#stop-btn:active { font-size: 30px; }
+#reset-btn:active { font-size: 30px; }
+#set-btn:active { font-size: 30px; }
+
+#timer-display:hover {font-size: 8.2rem;}

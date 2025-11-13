@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>EGG TIMER</h1>
+
+    <div class="timer-container">
+        <input type="number" id="minutes-input" placeholder="Minutter" min="0" value="5">
+        <input type="seconds" id="seconds-input" placeholder="Sekunder" min="0" max="59" value="0">
+        <button id="set-btn">Sett tid</button>
+        <div class="timer-display" id="timer-display">
+            05:00
+        </div>
+        <button id="start-btn">Start</button>
+        <button id="stop-btn">Stopp</button>
+        <button id="reset-btn">Tilbakestill</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
